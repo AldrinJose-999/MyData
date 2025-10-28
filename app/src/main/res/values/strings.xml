@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyData</string>
+    <string name="read_db">Read User</string>
+    <string name="user_database">User - CP- Database</string>
+    <string name="add_and_view_users_easily">Add and view users easily</string>
+    <string name="enter_user_name">Enter user name</string>
+    <string name="add_user">Add User</string>
+</resources>
